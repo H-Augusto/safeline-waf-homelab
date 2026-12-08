@@ -888,10 +888,17 @@ sudo tail -n 50 /var/log/apache2/error.log
 - [x] Rate limit testado
 - [x] Auth testado
 - [x] Deny por IP testado
-- [ ] Snapshot `lab-final`
-- [ ] Regras de teste desligadas
+- [x] Snapshot `lab-final`
+- [x] Regras de teste removidas (deny rule, auth, rate limit customizado)
 
 Snapshot final no VirtualBox: **`lab-final`**.
+
+> **O que significa "regras de teste desligadas":** durante os testes eu criei
+> controles temporários: a deny rule `Block Kali`, o AUTH na borda e um rate
+> limit bem baixo no HTTP Flood. Se eles ficam ligados, o Kali continua
+> recebendo `403`/`467` e o lab deixa de se comportar como o setup normal.
+> Por isso, no fim eu removi a deny rule, desliguei o AUTH e devolvi o rate
+> limit ao padrão.
 
 > **Por que snapshot?** Ele salva o estado da VM (disco + memória) e permite
 > voltar exatamente para "tudo funcionando" depois de qualquer experimento.
