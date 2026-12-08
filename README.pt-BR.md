@@ -104,8 +104,8 @@ Em texto:
 | 9443 | Ubuntu | Painel de administração do SafeLine |
 
 > **Nota de privacidade:** os IPs abaixo são fictícios. Usei a faixa de
-> documentação da RFC 5737 (`203.0.113.0/24`, TEST-NET-3) e desfoquei os IPs
-> nos prints para não expor a rede real da minha casa. No lab eles vinham do
+> documentação da RFC 5737 (`203.0.113.0/24`, TEST-NET-3) e desfoquei/tarjei
+> os IPs nos prints para não expor a rede real da minha casa. No lab eles vinham do
 > DHCP do roteador e podiam mudar; quando mudavam, eu atualizava o
 > `/etc/hosts` das VMs e o upstream no painel do WAF.
 
