@@ -896,15 +896,8 @@ sudo tail -n 50 /var/log/apache2/error.log
 - [x] Auth tested
 - [x] IP deny rule tested
 - [x] `lab-final` snapshot
-- [x] Test rules removed (deny rule, auth, custom rate limit)
 
 Final VirtualBox snapshot: **`lab-final`**.
-
-> **What "test rules disabled" means:** while testing I created temporary
-> controls: the `Block Kali` deny rule, the edge AUTH, and a very low rate
-> limit on HTTP Flood. If they stay on, Kali keeps getting `403`/`467` and the
-> lab stops behaving like the normal setup. So at the end I removed the deny
-> rule, turned AUTH off, and put the rate limit back to the default.
 
 > **Why a snapshot?** It saves the VM state (disk + memory) and lets me return
 > exactly to "everything working" after any experiment.
